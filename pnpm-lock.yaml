@@ -8,15 +8,45 @@ importers:
 
   .:
     dependencies:
+      '@babylonjs/core':
+        specifier: ^8.45.3
+        version: 8.45.3
+      '@babylonjs/gui':
+        specifier: ^8.45.3
+        version: 8.45.3(@babylonjs/core@8.45.3)
+      '@babylonjs/inspector':
+        specifier: ^8.45.3
+        version: 8.45.3(@babylonjs/addons@8.45.3(@babylonjs/core@8.45.3))(@babylonjs/core@8.45.3)(@babylonjs/gui-editor@8.45.3(@babylonjs/core@8.45.3)(@babylonjs/gui@8.45.3(@babylonjs/core@8.45.3))(@types/react-dom@19.2.3(@types/react@19.2.8))(@types/react@19.2.8))(@babylonjs/gui@8.45.3(@babylonjs/core@8.45.3))(@babylonjs/loaders@8.45.3(@babylonjs/core@8.45.3)(babylonjs-gltf2interface@8.45.3))(@babylonjs/materials@8.45.3(@babylonjs/core@8.45.3))(@babylonjs/serializers@8.45.3(@babylonjs/core@8.45.3)(babylonjs-gltf2interface@8.45.3))(@types/react-dom@19.2.3(@types/react@19.2.8))(@types/react@19.2.8)
+      '@babylonjs/materials':
+        specifier: ^8.45.3
+        version: 8.45.3(@babylonjs/core@8.45.3)
+      '@types/lodash-es':
+        specifier: ^4.17.12
+        version: 4.17.12
+      babylonjs:
+        specifier: ^8.45.3
+        version: 8.45.3
+      babylonjs-hook:
+        specifier: ^0.1.1
+        version: 0.1.1(@babylonjs/core@8.45.3)(react@19.2.3)
+      lodash-es:
+        specifier: ^4.17.22
+        version: 4.17.22
       next:
         specifier: 16.1.1
         version: 16.1.1(@babel/core@7.28.5)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react:
         specifier: 19.2.3
         version: 19.2.3
+      react-babylonjs:
+        specifier: 3.2.5-beta.2
+        version: 3.2.5-beta.2(@babylonjs/core@8.45.3)(@babylonjs/gui@8.45.3(@babylonjs/core@8.45.3))(react-dom@19.2.3(react@19.2.3))(react-reconciler@0.31.0(react@19.2.3))(react@19.2.3)
       react-dom:
         specifier: 19.2.3
         version: 19.2.3(react@19.2.3)
+      zustand:
+        specifier: ^5.0.9
+        version: 5.0.9(@types/react@19.2.8)(react@19.2.3)
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4
@@ -116,6 +146,57 @@ packages:
     resolution: {integrity: sha512-qQ5m48eI/MFLQ5PxQj4PFaprjyCTLI37ElWMmNs0K8Lk3dVeOdNpB3ks8jc7yM5CDmVC73eMVk/trk3fgmrUpA==}
     engines: {node: '>=6.9.0'}
 
+  '@babylonjs/addons@8.45.3':
+    resolution: {integrity: sha512-fjV8QHDk8GzaPcBZeSkzsIR2LipPolF6OOb+52lMxhFWerUPtOsUQUvwOmeHuN6niy8WHAOsd2gj9HUqbJqDAg==}
+    peerDependencies:
+      '@babylonjs/core': ^8.0.0
+
+  '@babylonjs/core@8.45.3':
+    resolution: {integrity: sha512-mDjnilmK9OMo1eEia1xhWuPX1smnWCdVhL8MpzXKry+IrX8eyWaoPeyguXVrmJwlex84d+qKmegFVeADWKzbKQ==}
+
+  '@babylonjs/gui-editor@8.45.3':
+    resolution: {integrity: sha512-XDi4mWx1I/opaLRjuPesj7NviUqzLk0gVcsLEDH0t9NJkv7c6MpqfesQJIy71ROHSfLMADBH8u8MbDJU4xom0Q==}
+    peerDependencies:
+      '@babylonjs/core': ^8.0.0
+      '@babylonjs/gui': ^8.0.0
+      '@types/react': '>=16.7.3'
+      '@types/react-dom': '>=16.0.9'
+
+  '@babylonjs/gui@8.45.3':
+    resolution: {integrity: sha512-F3CYeiGZS5EDMZLiUVaOL2FRcEtBfJuWZxpWUF+QNHiGQg1sgW+D3KZkoEg1+8fwtklwwSmvoZwFbzYzbCXkHg==}
+    peerDependencies:
+      '@babylonjs/core': ^8.0.0
+
+  '@babylonjs/inspector@8.45.3':
+    resolution: {integrity: sha512-+6pZV1hQavRn04zHE8ePuAH3p6aCXoyNv0qrzGhsHMvOwEDibWcDRz2mfiNmZRu7xPvaJm+esCHD+OvXIy9ylA==}
+    peerDependencies:
+      '@babylonjs/addons': ^8.0.0
+      '@babylonjs/core': ^8.0.0
+      '@babylonjs/gui': ^8.0.0
+      '@babylonjs/gui-editor': ^8.0.0
+      '@babylonjs/loaders': ^8.0.0
+      '@babylonjs/materials': ^8.0.0
+      '@babylonjs/serializers': ^8.0.0
+      '@types/react': '>=16.7.3'
+      '@types/react-dom': '>=16.0.9'
+
+  '@babylonjs/loaders@8.45.3':
+    resolution: {integrity: sha512-hR9YWtpRzzM1NQdbr+qedfR8On/5wDbEQjdCEZKE2Wgs7W2s9U5UVoT+rSzaMLky4Nkb1umCv/as+vsqh0x0mA==}
+    peerDependencies:
+      '@babylonjs/core': ^8.0.0
+      babylonjs-gltf2interface: ^8.0.0
+
+  '@babylonjs/materials@8.45.3':
+    resolution: {integrity: sha512-/+FTxiGN3of+rtkLzV5hRohkyyrmLoe40EmLde4TPoGky1f7gTn8We/kBjkaSoD2btg/RuzsU9VAdnIzb/QIFQ==}
+    peerDependencies:
+      '@babylonjs/core': ^8.6.0
+
+  '@babylonjs/serializers@8.45.3':
+    resolution: {integrity: sha512-HQcXPooct49ZhvNFK1NASmUfAJxsJZDFGvmtUwyAwxkURMmjuPGMO+Ko6Zb66oZYioaeYbxzVqmoOh6XTbEKsA==}
+    peerDependencies:
+      '@babylonjs/core': ^8.0.0
+      babylonjs-gltf2interface: ^8.0.0
+
   '@emnapi/core@1.8.1':
     resolution: {integrity: sha512-AvT9QFpxK0Zd8J0jopedNm+w/2fIzvtPKPjqyw9jwvBaReTTqPBk9Hixaz7KbjimP+QNz605/XnjFcDAL2pqBg==}
 
@@ -162,6 +243,22 @@ packages:
   '@eslint/plugin-kit@0.4.1':
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@fortawesome/fontawesome-common-types@6.7.2':
+    resolution: {integrity: sha512-Zs+YeHUC5fkt7Mg1l6XTniei3k4bwG/yo3iFUtZWd/pMx9g3fdvkSK9E0FOC+++phXOka78uJcYb8JaFkW52Xg==}
+    engines: {node: '>=6'}
+
+  '@fortawesome/fontawesome-svg-core@6.7.2':
+    resolution: {integrity: sha512-yxtOBWDrdi5DD5o1pmVdq3WMCvnobT0LU6R8RyyVXPvFRd2o79/0NCuQoCjNTeZz9EzA9xS3JxNWfv54RIHFEA==}
+    engines: {node: '>=6'}
+
+  '@fortawesome/free-regular-svg-icons@6.7.2':
+    resolution: {integrity: sha512-7Z/ur0gvCMW8G93dXIQOkQqHo2M5HLhYrRVC0//fakJXxcF1VmMPsxnG6Ee8qEylA8b8Q3peQXWMNZ62lYF28g==}
+    engines: {node: '>=6'}
+
+  '@fortawesome/free-solid-svg-icons@6.7.2':
+    resolution: {integrity: sha512-GsBrnOzU8uj0LECDfD5zomZJIjrPhIlWU82AHwa2s40FKH+kcxQaBvBo3Z4TxyZHIyX8XTDxsyA33/Vx9eFuQA==}
+    engines: {node: '>=6'}
 
   '@humanfs/core@0.19.1':
     resolution: {integrity: sha512-5DyQ4+1JEUzejeK1JGICcideyfUbGixgS9jNgex5nqkW+cY7WZhxBigmieN5Qnw9ZosSNVC9KQKyb+GUaGyKUA==}
@@ -511,6 +608,12 @@ packages:
   '@types/json5@0.0.29':
     resolution: {integrity: sha512-dRLjCWHYg4oaA77cxO64oO+7JwCwnIzkZPdrrC71jQmQtlhM556pwKo5bUzqvZndkVbeFLIIi+9TC40JNF5hNQ==}
 
+  '@types/lodash-es@4.17.12':
+    resolution: {integrity: sha512-0NgftHUcV4v34VhXm8QBSftKVXtbkBG3ViCjs6+eJ5a6y6Mi/jiFGPc1sC7QK+9BFhWrURE3EOggmWaSxL9OzQ==}
+
+  '@types/lodash@4.17.23':
+    resolution: {integrity: sha512-RDvF6wTulMPjrNdCoYRC8gNR880JNGT8uB+REUpC2Ns4pRqQJhGz90wh7rgdXDPpCczF3VGktDuFGVnz8zP7HA==}
+
   '@types/node@20.19.28':
     resolution: {integrity: sha512-VyKBr25BuFDzBFCK5sUM6ZXiWfqgCTwTAOK8qzGV/m9FCirXYDlmczJ+d5dXBAQALGCdRRdbteKYfJ84NGEusw==}
 
@@ -750,6 +853,18 @@ packages:
   axobject-query@4.1.0:
     resolution: {integrity: sha512-qIj0G9wZbMGNLjLmg1PT6v2mE9AH2zlnADJD/2tC6E00hgmhUOfEB6greHPAfLRSufHqROIUTkw6E+M3lH0PTQ==}
     engines: {node: '>= 0.4'}
+
+  babylonjs-gltf2interface@8.45.3:
+    resolution: {integrity: sha512-2zxjrmvLnUC6itiUmXBfgokEiP7G+zBd7uwQo89pSp9m7zQnGrnt/LhWtGtaO6XRzNvT6wS2o3xLGTveM+RCsQ==}
+
+  babylonjs-hook@0.1.1:
+    resolution: {integrity: sha512-uLcaX08NJy/1DeI+3GNQWQ2lQazhCR4U4jC6V+xy9rEvCCeFml3EWlwEwZv+8+oSHnMMV761jeQGjn9dVzgfMQ==}
+    peerDependencies:
+      '@babylonjs/core': 4.x||>5.0.0-rc||5.x
+      react: '>=16'
+
+  babylonjs@8.45.3:
+    resolution: {integrity: sha512-/faoxU2Ku/2fPuW+AtK8kErnp9kMiFbamn/7kueVlxnX3D5e4C4gSAIJDF6gj3wPrUfQISnyNeoHGLAhKNUrQQ==}
 
   balanced-match@1.0.2:
     resolution: {integrity: sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw==}
@@ -1440,6 +1555,9 @@ packages:
     resolution: {integrity: sha512-iPZK6eYjbxRu3uB4/WZ3EsEIMJFMqAoopl3R+zuq0UjcAm/MO6KCweDgPfP3elTztoKP3KtnVHxTn2NHBSDVUw==}
     engines: {node: '>=10'}
 
+  lodash-es@4.17.22:
+    resolution: {integrity: sha512-XEawp1t0gxSi9x01glktRZ5HDy0HXqrM0x5pXQM98EaI0NxO6jVM7omDOxsuEo5UIASAnm2bRp1Jt/e0a2XU8Q==}
+
   lodash.merge@4.6.2:
     resolution: {integrity: sha512-0KpjqXRVvrYyCsX1swR/XTK0va6VQkQM6MNo7PqW77ByjAhoARA8EfrP1N4+KlKj8YS0ZUCtRT/YUuhyYDujIQ==}
 
@@ -1615,6 +1733,19 @@ packages:
   queue-microtask@1.2.3:
     resolution: {integrity: sha512-NuaNSa6flKT5JaSYQzJok04JzTL1CA6aGhv5rfLW3PgqA+M2ChpZQnAC8h8i4ZFkBS8X5RqkDBHA7r4hej3K9A==}
 
+  react-babylonjs@3.2.5-beta.2:
+    resolution: {integrity: sha512-loYNlDCVj9MK8ftd5Tmyzp/iZtmVM7jk314kCQOSDubnw63OvOiwlPeY8s8bptLLIHSnSLyYQB8Tos6A275o8A==}
+    engines: {node: '>=14.0.0'}
+    peerDependencies:
+      '@babylonjs/core': 5.x || 6.x || 7.x || 8.x
+      '@babylonjs/gui': 5.x || 6.x || 7.x || 8.x
+      react: '>=17'
+      react-dom: '>=17'
+      react-reconciler: 0.29.2 || 0.31.0
+    peerDependenciesMeta:
+      react-dom:
+        optional: true
+
   react-dom@19.2.3:
     resolution: {integrity: sha512-yELu4WmLPw5Mr/lmeEpox5rw3RETacE++JgHqQzd2dg+YbJuat3jH4ingc+WPZhxaoFzdv9y33G+F7Nl5O0GBg==}
     peerDependencies:
@@ -1622,6 +1753,12 @@ packages:
 
   react-is@16.13.1:
     resolution: {integrity: sha512-24e6ynE2H+OKt4kqsOvNd8kBpV65zoxbA4BVsEOB3ARVWQki/DHzaUoC5KuON/BiccDaCCTZBuOcfZs70kR8bQ==}
+
+  react-reconciler@0.31.0:
+    resolution: {integrity: sha512-7Ob7Z+URmesIsIVRjnLoDGwBEG/tVitidU0nMsqX/eeJaLY89RISO/10ERe0MqmzuKUUB1rmY+h1itMbUHg9BQ==}
+    engines: {node: '>=0.10.0'}
+    peerDependencies:
+      react: ^19.0.0
 
   react@19.2.3:
     resolution: {integrity: sha512-Ku/hhYbVjOQnXDZFv2+RibmLFGwFdeeKHFcOTlrt7xplBnya5OGn/hIRDsqDiSUcfORsDC7MPxwork8jBwsIWA==}
@@ -1669,6 +1806,9 @@ packages:
   safe-regex-test@1.1.0:
     resolution: {integrity: sha512-x/+Cz4YrimQxQccJf5mKEbIa1NzeCRNI5Ecl/ekmlYaampdNLPalVyIcCZNNH3MvmqBugV5TMYZXv0ljslUlaw==}
     engines: {node: '>= 0.4'}
+
+  scheduler@0.25.0:
+    resolution: {integrity: sha512-xFVuu11jh+xcO7JOAGJNOXld8/TcEHK/4CituBUeUb5hqxJLj9YuemAEuvm9gQ/+pgXYfbQuqAkiYu+u7YEsNA==}
 
   scheduler@0.27.0:
     resolution: {integrity: sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q==}
@@ -1904,6 +2044,24 @@ packages:
   zod@4.3.5:
     resolution: {integrity: sha512-k7Nwx6vuWx1IJ9Bjuf4Zt1PEllcwe7cls3VNzm4CQ1/hgtFUK2bRNG3rvnpPUhFjmqJKAKtjV576KnUkHocg/g==}
 
+  zustand@5.0.9:
+    resolution: {integrity: sha512-ALBtUj0AfjJt3uNRQoL1tL2tMvj6Gp/6e39dnfT6uzpelGru8v1tPOGBzayOWbPJvujM8JojDk3E1LxeFisBNg==}
+    engines: {node: '>=12.20.0'}
+    peerDependencies:
+      '@types/react': '>=18.0.0'
+      immer: '>=9.0.6'
+      react: '>=18.0.0'
+      use-sync-external-store: '>=1.2.0'
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+      immer:
+        optional: true
+      react:
+        optional: true
+      use-sync-external-store:
+        optional: true
+
 snapshots:
 
   '@alloc/quick-lru@5.2.0': {}
@@ -2008,6 +2166,52 @@ snapshots:
       '@babel/helper-string-parser': 7.27.1
       '@babel/helper-validator-identifier': 7.28.5
 
+  '@babylonjs/addons@8.45.3(@babylonjs/core@8.45.3)':
+    dependencies:
+      '@babylonjs/core': 8.45.3
+
+  '@babylonjs/core@8.45.3': {}
+
+  '@babylonjs/gui-editor@8.45.3(@babylonjs/core@8.45.3)(@babylonjs/gui@8.45.3(@babylonjs/core@8.45.3))(@types/react-dom@19.2.3(@types/react@19.2.8))(@types/react@19.2.8)':
+    dependencies:
+      '@babylonjs/core': 8.45.3
+      '@babylonjs/gui': 8.45.3(@babylonjs/core@8.45.3)
+      '@types/react': 19.2.8
+      '@types/react-dom': 19.2.3(@types/react@19.2.8)
+
+  '@babylonjs/gui@8.45.3(@babylonjs/core@8.45.3)':
+    dependencies:
+      '@babylonjs/core': 8.45.3
+
+  '@babylonjs/inspector@8.45.3(@babylonjs/addons@8.45.3(@babylonjs/core@8.45.3))(@babylonjs/core@8.45.3)(@babylonjs/gui-editor@8.45.3(@babylonjs/core@8.45.3)(@babylonjs/gui@8.45.3(@babylonjs/core@8.45.3))(@types/react-dom@19.2.3(@types/react@19.2.8))(@types/react@19.2.8))(@babylonjs/gui@8.45.3(@babylonjs/core@8.45.3))(@babylonjs/loaders@8.45.3(@babylonjs/core@8.45.3)(babylonjs-gltf2interface@8.45.3))(@babylonjs/materials@8.45.3(@babylonjs/core@8.45.3))(@babylonjs/serializers@8.45.3(@babylonjs/core@8.45.3)(babylonjs-gltf2interface@8.45.3))(@types/react-dom@19.2.3(@types/react@19.2.8))(@types/react@19.2.8)':
+    dependencies:
+      '@babylonjs/addons': 8.45.3(@babylonjs/core@8.45.3)
+      '@babylonjs/core': 8.45.3
+      '@babylonjs/gui': 8.45.3(@babylonjs/core@8.45.3)
+      '@babylonjs/gui-editor': 8.45.3(@babylonjs/core@8.45.3)(@babylonjs/gui@8.45.3(@babylonjs/core@8.45.3))(@types/react-dom@19.2.3(@types/react@19.2.8))(@types/react@19.2.8)
+      '@babylonjs/loaders': 8.45.3(@babylonjs/core@8.45.3)(babylonjs-gltf2interface@8.45.3)
+      '@babylonjs/materials': 8.45.3(@babylonjs/core@8.45.3)
+      '@babylonjs/serializers': 8.45.3(@babylonjs/core@8.45.3)(babylonjs-gltf2interface@8.45.3)
+      '@fortawesome/fontawesome-svg-core': 6.7.2
+      '@fortawesome/free-regular-svg-icons': 6.7.2
+      '@fortawesome/free-solid-svg-icons': 6.7.2
+      '@types/react': 19.2.8
+      '@types/react-dom': 19.2.3(@types/react@19.2.8)
+
+  '@babylonjs/loaders@8.45.3(@babylonjs/core@8.45.3)(babylonjs-gltf2interface@8.45.3)':
+    dependencies:
+      '@babylonjs/core': 8.45.3
+      babylonjs-gltf2interface: 8.45.3
+
+  '@babylonjs/materials@8.45.3(@babylonjs/core@8.45.3)':
+    dependencies:
+      '@babylonjs/core': 8.45.3
+
+  '@babylonjs/serializers@8.45.3(@babylonjs/core@8.45.3)(babylonjs-gltf2interface@8.45.3)':
+    dependencies:
+      '@babylonjs/core': 8.45.3
+      babylonjs-gltf2interface: 8.45.3
+
   '@emnapi/core@1.8.1':
     dependencies:
       '@emnapi/wasi-threads': 1.1.0
@@ -2069,6 +2273,20 @@ snapshots:
     dependencies:
       '@eslint/core': 0.17.0
       levn: 0.4.1
+
+  '@fortawesome/fontawesome-common-types@6.7.2': {}
+
+  '@fortawesome/fontawesome-svg-core@6.7.2':
+    dependencies:
+      '@fortawesome/fontawesome-common-types': 6.7.2
+
+  '@fortawesome/free-regular-svg-icons@6.7.2':
+    dependencies:
+      '@fortawesome/fontawesome-common-types': 6.7.2
+
+  '@fortawesome/free-solid-svg-icons@6.7.2':
+    dependencies:
+      '@fortawesome/fontawesome-common-types': 6.7.2
 
   '@humanfs/core@0.19.1': {}
 
@@ -2334,6 +2552,12 @@ snapshots:
 
   '@types/json5@0.0.29': {}
 
+  '@types/lodash-es@4.17.12':
+    dependencies:
+      '@types/lodash': 4.17.23
+
+  '@types/lodash@4.17.23': {}
+
   '@types/node@20.19.28':
     dependencies:
       undici-types: 6.21.0
@@ -2595,6 +2819,15 @@ snapshots:
   axe-core@4.11.1: {}
 
   axobject-query@4.1.0: {}
+
+  babylonjs-gltf2interface@8.45.3: {}
+
+  babylonjs-hook@0.1.1(@babylonjs/core@8.45.3)(react@19.2.3):
+    dependencies:
+      '@babylonjs/core': 8.45.3
+      react: 19.2.3
+
+  babylonjs@8.45.3: {}
 
   balanced-match@1.0.2: {}
 
@@ -3417,6 +3650,8 @@ snapshots:
     dependencies:
       p-locate: 5.0.0
 
+  lodash-es@4.17.22: {}
+
   lodash.merge@4.6.2: {}
 
   loose-envify@1.4.0:
@@ -3591,12 +3826,26 @@ snapshots:
 
   queue-microtask@1.2.3: {}
 
+  react-babylonjs@3.2.5-beta.2(@babylonjs/core@8.45.3)(@babylonjs/gui@8.45.3(@babylonjs/core@8.45.3))(react-dom@19.2.3(react@19.2.3))(react-reconciler@0.31.0(react@19.2.3))(react@19.2.3):
+    dependencies:
+      '@babylonjs/core': 8.45.3
+      '@babylonjs/gui': 8.45.3(@babylonjs/core@8.45.3)
+      react: 19.2.3
+      react-reconciler: 0.31.0(react@19.2.3)
+    optionalDependencies:
+      react-dom: 19.2.3(react@19.2.3)
+
   react-dom@19.2.3(react@19.2.3):
     dependencies:
       react: 19.2.3
       scheduler: 0.27.0
 
   react-is@16.13.1: {}
+
+  react-reconciler@0.31.0(react@19.2.3):
+    dependencies:
+      react: 19.2.3
+      scheduler: 0.25.0
 
   react@19.2.3: {}
 
@@ -3660,6 +3909,8 @@ snapshots:
       call-bound: 1.0.4
       es-errors: 1.3.0
       is-regex: 1.2.1
+
+  scheduler@0.25.0: {}
 
   scheduler@0.27.0: {}
 
@@ -4006,3 +4257,8 @@ snapshots:
       zod: 4.3.5
 
   zod@4.3.5: {}
+
+  zustand@5.0.9(@types/react@19.2.8)(react@19.2.3):
+    optionalDependencies:
+      '@types/react': 19.2.8
+      react: 19.2.3
